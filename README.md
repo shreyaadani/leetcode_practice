@@ -97,6 +97,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/shreyaadani/leetcode_practice/tree/master/0300-longest-increasing-subsequence) |
 | [0392-is-subsequence](https://github.com/shreyaadani/leetcode_practice/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/shreyaadani/leetcode_practice/tree/master/0410-split-array-largest-sum) |
+| [0968-binary-tree-cameras](https://github.com/shreyaadani/leetcode_practice/tree/master/0968-binary-tree-cameras) |
 ## Trie
 |  |
 | ------- |
@@ -168,6 +169,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shreyaadani/leetcode_practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/shreyaadani/leetcode_practice/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/shreyaadani/leetcode_practice/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0968-binary-tree-cameras](https://github.com/shreyaadani/leetcode_practice/tree/master/0968-binary-tree-cameras) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -197,6 +199,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shreyaadani/leetcode_practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/shreyaadani/leetcode_practice/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/shreyaadani/leetcode_practice/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0968-binary-tree-cameras](https://github.com/shreyaadani/leetcode_practice/tree/master/0968-binary-tree-cameras) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -217,6 +220,7 @@
 | [0261-graph-valid-tree](https://github.com/shreyaadani/leetcode_practice/tree/master/0261-graph-valid-tree) |
 | [0547-number-of-provinces](https://github.com/shreyaadani/leetcode_practice/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/shreyaadani/leetcode_practice/tree/master/0733-flood-fill) |
+| [0968-binary-tree-cameras](https://github.com/shreyaadani/leetcode_practice/tree/master/0968-binary-tree-cameras) |
 ## Union-Find
 |  |
 | ------- |
@@ -432,4 +436,8 @@
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/shreyaadani/leetcode_practice/tree/master/0739-daily-temperatures) |
+## DP on Trees
+|  |
+| ------- |
+| [0968-binary-tree-cameras](https://github.com/shreyaadani/leetcode_practice/tree/master/0968-binary-tree-cameras) |
 <!---LeetCode Topics End-->
