@@ -302,6 +302,7 @@
 | [0009-palindrome-number](https://github.com/shreyaadani/leetcode_practice/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/shreyaadani/leetcode_practice/tree/master/0070-climbing-stairs) |
 | [0380-insert-delete-getrandom-o1](https://github.com/shreyaadani/leetcode_practice/tree/master/0380-insert-delete-getrandom-o1) |
+| [1518-water-bottles](https://github.com/shreyaadani/leetcode_practice/tree/master/1518-water-bottles) |
 | [2358-maximum-number-of-groups-entering-a-competition](https://github.com/shreyaadani/leetcode_practice/tree/master/2358-maximum-number-of-groups-entering-a-competition) |
 ## Recursion
 |  |
@@ -440,4 +441,8 @@
 |  |
 | ------- |
 | [0968-binary-tree-cameras](https://github.com/shreyaadani/leetcode_practice/tree/master/0968-binary-tree-cameras) |
+## Simulation
+|  |
+| ------- |
+| [1518-water-bottles](https://github.com/shreyaadani/leetcode_practice/tree/master/1518-water-bottles) |
 <!---LeetCode Topics End-->
